@@ -1,0 +1,85 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:800px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#333;
+}
+
+.student-info{
+    margin-bottom:20px;
+    line-height:1.8;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+table th{
+    background:#007bff;
+    color:white;
+}
+
+.result-box{
+    margin-top:30px;
+    padding:20px;
+    background:#f1f5ff;
+    border-radius:10px;
+    text-align:center;
+}
+
+.result-box h2{
+    margin-bottom:10px;
+}
+
+.grade-a{
+    color:green;
+}
+
+.grade-b{
+    color:#2196f3;
+}
+
+.grade-c{
+    color:orange;
+}
+
+.grade-d{
+    color:#ff5722;
+}
+
+.grade-f{
+    color:red;
+}

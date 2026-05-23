@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Grade Calculator</h1>
+
+    <div class="student-info">
+        <p><strong>Name:</strong> <span id="studentName"></span></p>
+        <p><strong>ID:</strong> <span id="studentId"></span></p>
+        <p><strong>Class:</strong> <span id="studentClass"></span></p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+
+        <tbody id="marksTable">
+        </tbody>
+    </table>
+
+    <div class="result-box">
+        <h2>Total Percentage: <span id="percentage">0%</span></h2>
+        <h2>Final Grade: <span id="finalGrade">-</span></h2>
+    </div>
+
+</div>
+
+<script src="calculator.js"></script>
+</body>
+</html>
